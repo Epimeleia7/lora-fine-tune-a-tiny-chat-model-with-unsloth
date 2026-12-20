@@ -85,8 +85,24 @@ def trainable_fraction(trainable_count, total_count):
         return 0.0
     return trainable_count / total_count
 
-# Step 9 - build_instruction_examples (not yet solved)
-# TODO: implement
+# Step 9 - build_instruction_examples
+def build_instruction_examples():
+    """Return a small list of {'instruction', 'response'} dicts for SFT."""
+    examples = [
+        {
+            "instruction": "解释什么是 Python 列表推导式",
+            "response": "列表推导式是 Python 快速生成列表的简写方式，格式一般是 [表达式 for 变量 in 可迭代对象]。例如 [x*2 for x in range(5)] 会生成 [0, 2, 4, 6, 8]。"
+        },
+        {
+            "instruction": "写一个函数计算两个数的和",
+            "response": "```python\ndef add(a, b):\n    return a + b\n```"
+        },
+        {
+            "instruction": "什么是机器学习？",
+            "response": "机器学习是人工智能的一个分支，让计算机从数据里自动学习规律，而不是只依靠硬编码的规则，用来做预测、分类等任务。"
+        }
+    ]
+    return examples
 
 # Step 10 - format_instruction_example (not yet solved)
 # TODO: implement
